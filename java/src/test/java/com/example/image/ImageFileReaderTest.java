@@ -103,7 +103,7 @@ class ImageFileReaderTest {
         }
     }
 
-    // @Disabled("Manual UI test. Enable locally to preview the image and press q to close the window.")
+    @Disabled("Manual UI test. Enable locally to preview the image and press q to close the window.")
     @Test
     void displayReadImageAndCloseWindowOnQ() throws Exception {
         // Swing-based preview requires a desktop environment and an available display server.
